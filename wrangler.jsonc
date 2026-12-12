@@ -1,9 +1,9 @@
 {
+  // Cloudflare serves the static site in web/ as-is; there is nothing to build.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "weather-app-angular",
   "compatibility_date": "2025-04-01",
   "assets": {
-    "directory": "./dist/weather-app-angular/browser",
-    "not_found_handling": "single-page-application"
+    "directory": "./web"
   }
 }

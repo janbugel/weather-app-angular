@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weatherbench — weather providers, scored</title>
+<meta name="description" content="Weather forecast providers scored against airport observations: accuracy, speed and reliability.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Weatherbench</h1>
+    <p class="lede">Weather providers, scored against what airports actually measured.</p>
+    <p class="meta" id="updated">Loading…</p>
+  </div>
+</header>
+
+<main class="wrap" id="app" hidden>
+  <section class="stats" id="stats" aria-label="Benchmark totals"></section>
+
+  <section>
+    <div class="head">
+      <h2>Accuracy</h2>
+      <div class="seg" id="leads" role="group" aria-label="Forecast lead time"></div>
+    </div>
+    <p class="note" id="accuracy-note"></p>
+    <div class="scroll"><table id="accuracy"></table></div>
+    <figure id="lead-figure" hidden>
+      <figcaption>Temperature error by how far ahead the forecast was made</figcaption>
+      <div class="legend" id="lead-legend"></div>
+      <div class="chart" id="lead-chart"></div>
+    </figure>
+  </section>
+
+  <section>
+    <div class="head"><h2>Speed and reliability</h2></div>
+    <p class="note">Response time is measured from the collector for successful requests; the bar is the median and the line reaches the 95th percentile.</p>
+    <div class="scroll"><table id="speed"></table></div>
+  </section>
+
+  <section>
+    <div class="head">
+      <h2>Side by side</h2>
+      <label class="pick">Station <select id="station"></select></label>
+    </div>
+    <p class="note" id="now-note"></p>
+    <div class="scroll"><table id="now"></table></div>
+    <figure>
+      <figcaption>Forecast temperature for the next 72 hours</figcaption>
+      <div class="legend" id="outlook-legend"></div>
+      <div class="chart" id="outlook-chart"></div>
+    </figure>
+  </section>
+
+  <section class="method">
+    <div class="head"><h2>How it works</h2></div>
+    <ul>
+      <li>Every hour a small Go program asks each provider for a forecast at twelve airports and records its reading of the present. Every six hours it also records what each one predicts for +6, +24, +48 and +72 hours.</li>
+      <li>When that moment arrives, the prediction is compared with the airport's own weather report (METAR, from aviationweather.gov) taken within 35 minutes of it.</li>
+      <li><b>Error</b> is the average size of the miss. <b>Bias</b> is the average direction: above zero means the provider runs warm.</li>
+      <li>Providers that publish only every three hours are interpolated between their points. Providers that report whole degrees are scored as given.</li>
+      <li>Scores cover the last <span id="window">30</span> days. This page is a static file; the collector rewrites its data.</li>
+    </ul>
+  </section>
+</main>
+
+<p class="wrap empty" id="empty" hidden>No benchmark data yet. Run <code>weatherbench update</code> to collect the first cycle.</p>
+<div id="tip" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>

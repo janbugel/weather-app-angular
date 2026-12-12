@@ -1,0 +1,4 @@
+{"latitude":51.48,"longitude":-0.46,"utc_offset_seconds":0,"timezone":"GMT",
+ "current":{"time":1797112800,"interval":900,"temperature_2m":10.8,"relative_humidity_2m":93,"wind_speed_10m":4.6},
+ "hourly":{"time":[1797109200,1797112800,1797116400,1797120000],
+  "temperature_2m":[11.0,10.8,null,10.1],"relative_humidity_2m":[92,93,94,95],"wind_speed_10m":[4.9,4.6,4.4,4.0]}}
