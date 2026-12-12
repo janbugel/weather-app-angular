@@ -120,3 +120,10 @@ figcaption { font-size: 13px; font-weight: 600; }
 .method b { color: var(--text); }
 .empty { color: var(--muted); padding-top: 24px; }
 code { font-size: 13px; background: var(--track); padding: 1px 5px; border-radius: 4px; }
+
+/* Phones: let provider names wrap so the score column stays on screen. */
+@media (max-width: 600px) {
+  td:first-child { white-space: normal; min-width: 104px; }
+  th, td { padding-left: 6px; padding-right: 6px; }
+  .bar { min-width: 104px; grid-template-columns: minmax(36px, 1fr) auto; gap: 6px; }
+}

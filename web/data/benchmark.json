@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797114363,
+ "generatedAt": 1797115456,
  "started": 1797114133,
  "windowDays": 30,
  "leads": [
@@ -10,7 +10,7 @@
   72
  ],
  "outlookStepHours": 3,
- "scored": 0,
+ "scored": 36,
  "pending": 164,
  "unscored": 0,
  "providers": [
@@ -21,20 +21,154 @@
    "source": "MET Norway / ECMWF",
    "step": "1 h, then 6 h",
    "leads": {
-    "0": null,
+    "0": {
+     "n": 12,
+     "mae": 1.36,
+     "bias": -0.98,
+     "rmse": 1.51,
+     "maeRh": 7.91,
+     "maeWind": 1.11
+    },
     "24": null,
     "48": null,
     "6": null,
     "72": null
    },
-   "stations": {},
-   "daily": [],
+   "stations": {
+    "BIRK": {
+     "0": {
+      "n": 1,
+      "mae": 1.3,
+      "bias": -1.3,
+      "rmse": 1.3,
+      "maeRh": 2.01,
+      "maeWind": 1.73
+     }
+    },
+    "EDDB": {
+     "0": {
+      "n": 1,
+      "mae": 1.6,
+      "bias": 1.6,
+      "rmse": 1.6,
+      "maeRh": 2.59,
+      "maeWind": 1.5
+     }
+    },
+    "EGLL": {
+     "0": {
+      "n": 1,
+      "mae": 0.1,
+      "bias": 0.1,
+      "rmse": 0.1,
+      "maeRh": 1.95,
+      "maeWind": 1.8
+     }
+    },
+    "FAOR": {
+     "0": {
+      "n": 1,
+      "mae": 1.1,
+      "bias": -1.1,
+      "rmse": 1.1,
+      "maeRh": 18.04,
+      "maeWind": 1.2
+     }
+    },
+    "KDEN": {
+     "0": {
+      "n": 1,
+      "mae": 1.7,
+      "bias": -1.7,
+      "rmse": 1.7,
+      "maeRh": 9.18,
+      "maeWind": 2.23
+     }
+    },
+    "KJFK": {
+     "0": {
+      "n": 1,
+      "mae": 1.5,
+      "bias": -1.5,
+      "rmse": 1.5,
+      "maeRh": 19.79,
+      "maeWind": 0.6
+     }
+    },
+    "OMDB": {
+     "0": {
+      "n": 1,
+      "mae": 1.6,
+      "bias": -1.6,
+      "rmse": 1.6,
+      "maeRh": 8.12,
+      "maeWind": 0.76
+     }
+    },
+    "RJTT": {
+     "0": {
+      "n": 1,
+      "mae": 2.6,
+      "bias": -2.6,
+      "rmse": 2.6,
+      "maeRh": 7.07,
+      "maeWind": 1.08
+     }
+    },
+    "SBGR": {
+     "0": {
+      "n": 1,
+      "mae": 1.9,
+      "bias": -1.9,
+      "rmse": 1.9,
+      "maeRh": 14.18,
+      "maeWind": 0.66
+     }
+    },
+    "VIDP": {
+     "0": {
+      "n": 1,
+      "mae": 0.6,
+      "bias": 0.6,
+      "rmse": 0.6,
+      "maeRh": 1.6,
+      "maeWind": 0.03
+     }
+    },
+    "WSSS": {
+     "0": {
+      "n": 1,
+      "mae": 1.8,
+      "bias": -1.8,
+      "rmse": 1.8,
+      "maeRh": 8.56,
+      "maeWind": 1.66
+     }
+    },
+    "YSSY": {
+     "0": {
+      "n": 1,
+      "mae": 0.5,
+      "bias": -0.5,
+      "rmse": 0.5,
+      "maeRh": 1.76,
+      "maeWind": 0.1
+     }
+    }
+   },
+   "daily": [
+    {
+     "day": "2026-12-12",
+     "mae": 1.36,
+     "n": 12
+    }
+   ],
    "reliability": {
-    "requests": 36,
+    "requests": 48,
     "okPct": 100,
-    "p50": 129,
+    "p50": 130,
     "p95": 581,
-    "avgKb": 38.35,
+    "avgKb": 38.34,
     "recent": [
      {
       "t": 1797114133,
@@ -251,6 +385,78 @@
       "ms": 129,
       "ok": true,
       "b": 39684
+     },
+     {
+      "t": 1797115456,
+      "ms": 588,
+      "ok": true,
+      "b": 38620
+     },
+     {
+      "t": 1797115456,
+      "ms": 130,
+      "ok": true,
+      "b": 38733
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 38412
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 39146
+     },
+     {
+      "t": 1797115456,
+      "ms": 130,
+      "ok": true,
+      "b": 39708
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 39465
+     },
+     {
+      "t": 1797115456,
+      "ms": 137,
+      "ok": true,
+      "b": 39836
+     },
+     {
+      "t": 1797115456,
+      "ms": 131,
+      "ok": true,
+      "b": 39655
+     },
+     {
+      "t": 1797115456,
+      "ms": 136,
+      "ok": true,
+      "b": 39688
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 39079
+     },
+     {
+      "t": 1797115456,
+      "ms": 133,
+      "ok": true,
+      "b": 38717
+     },
+     {
+      "t": 1797115456,
+      "ms": 171,
+      "ok": true,
+      "b": 39684
      }
     ]
    }
@@ -262,19 +468,153 @@
    "source": "World Weather Online",
    "step": "3 h, whole °C",
    "leads": {
-    "0": null,
+    "0": {
+     "n": 12,
+     "mae": 1.45,
+     "bias": -0.45,
+     "rmse": 1.94,
+     "maeRh": 6.9,
+     "maeWind": 1.25
+    },
     "24": null,
     "48": null,
     "6": null,
     "72": null
    },
-   "stations": {},
-   "daily": [],
+   "stations": {
+    "BIRK": {
+     "0": {
+      "n": 1,
+      "mae": 1,
+      "bias": -1,
+      "rmse": 1,
+      "maeRh": 0.09,
+      "maeWind": 1.47
+     }
+    },
+    "EDDB": {
+     "0": {
+      "n": 1,
+      "mae": 3,
+      "bias": 3,
+      "rmse": 3,
+      "maeRh": 3.81,
+      "maeWind": 1.1
+     }
+    },
+    "EGLL": {
+     "0": {
+      "n": 1,
+      "mae": 0,
+      "bias": 0,
+      "rmse": 0,
+      "maeRh": 0.45,
+      "maeWind": 1.1
+     }
+    },
+    "FAOR": {
+     "0": {
+      "n": 1,
+      "mae": 1,
+      "bias": 1,
+      "rmse": 1,
+      "maeRh": 6.84,
+      "maeWind": 2.5
+     }
+    },
+    "KDEN": {
+     "0": {
+      "n": 1,
+      "mae": 0.2,
+      "bias": -0.2,
+      "rmse": 0.2,
+      "maeRh": 7.48,
+      "maeWind": 1.03
+     }
+    },
+    "KJFK": {
+     "0": {
+      "n": 1,
+      "mae": 0.2,
+      "bias": -0.2,
+      "rmse": 0.2,
+      "maeRh": 6.49,
+      "maeWind": 1.4
+     }
+    },
+    "OMDB": {
+     "0": {
+      "n": 1,
+      "mae": 3,
+      "bias": -3,
+      "rmse": 3,
+      "maeRh": 5.82,
+      "maeWind": 0.14
+     }
+    },
+    "RJTT": {
+     "0": {
+      "n": 1,
+      "mae": 1,
+      "bias": -1,
+      "rmse": 1,
+      "maeRh": 4.03,
+      "maeWind": 2.42
+     }
+    },
+    "SBGR": {
+     "0": {
+      "n": 1,
+      "mae": 0,
+      "bias": 0,
+      "rmse": 0,
+      "maeRh": 2.78,
+      "maeWind": 0.96
+     }
+    },
+    "VIDP": {
+     "0": {
+      "n": 1,
+      "mae": 2,
+      "bias": 2,
+      "rmse": 2,
+      "maeRh": 18.6,
+      "maeWind": 0.07
+     }
+    },
+    "WSSS": {
+     "0": {
+      "n": 1,
+      "mae": 2,
+      "bias": -2,
+      "rmse": 2,
+      "maeRh": 7.16,
+      "maeWind": 0.36
+     }
+    },
+    "YSSY": {
+     "0": {
+      "n": 1,
+      "mae": 4,
+      "bias": -4,
+      "rmse": 4,
+      "maeRh": 19.26,
+      "maeWind": 2.5
+     }
+    }
+   },
+   "daily": [
+    {
+     "day": "2026-12-12",
+     "mae": 1.45,
+     "n": 12
+    }
+   ],
    "reliability": {
-    "requests": 36,
+    "requests": 48,
     "okPct": 100,
     "p50": 126,
-    "p95": 779,
+    "p95": 771,
     "avgKb": 38.61,
     "recent": [
      {
@@ -492,6 +832,78 @@
       "ms": 144,
       "ok": true,
       "b": 39660
+     },
+     {
+      "t": 1797115456,
+      "ms": 766,
+      "ok": true,
+      "b": 39461
+     },
+     {
+      "t": 1797115456,
+      "ms": 143,
+      "ok": true,
+      "b": 39760
+     },
+     {
+      "t": 1797115456,
+      "ms": 128,
+      "ok": true,
+      "b": 39671
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 39426
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 39521
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 39555
+     },
+     {
+      "t": 1797115456,
+      "ms": 143,
+      "ok": true,
+      "b": 39760
+     },
+     {
+      "t": 1797115456,
+      "ms": 128,
+      "ok": true,
+      "b": 39283
+     },
+     {
+      "t": 1797115456,
+      "ms": 126,
+      "ok": true,
+      "b": 39202
+     },
+     {
+      "t": 1797115456,
+      "ms": 129,
+      "ok": true,
+      "b": 39622
+     },
+     {
+      "t": 1797115456,
+      "ms": 126,
+      "ok": true,
+      "b": 39563
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 39660
      }
     ]
    }
@@ -503,19 +915,153 @@
    "source": "NOAA GFS (raw)",
    "step": "3 h, whole °C",
    "leads": {
-    "0": null,
+    "0": {
+     "n": 12,
+     "mae": 1.81,
+     "bias": 0.41,
+     "rmse": 1.97,
+     "maeRh": 12.57,
+     "maeWind": null
+    },
     "24": null,
     "48": null,
     "6": null,
     "72": null
    },
-   "stations": {},
-   "daily": [],
+   "stations": {
+    "BIRK": {
+     "0": {
+      "n": 1,
+      "mae": 0.4,
+      "bias": -0.4,
+      "rmse": 0.4,
+      "maeRh": 2.81,
+      "maeWind": null
+     }
+    },
+    "EDDB": {
+     "0": {
+      "n": 1,
+      "mae": 2,
+      "bias": 2,
+      "rmse": 2,
+      "maeRh": 12.41,
+      "maeWind": null
+     }
+    },
+    "EGLL": {
+     "0": {
+      "n": 1,
+      "mae": 2,
+      "bias": -2,
+      "rmse": 2,
+      "maeRh": 1.25,
+      "maeWind": null
+     }
+    },
+    "FAOR": {
+     "0": {
+      "n": 1,
+      "mae": 2,
+      "bias": 2,
+      "rmse": 2,
+      "maeRh": 8.16,
+      "maeWind": null
+     }
+    },
+    "KDEN": {
+     "0": {
+      "n": 1,
+      "mae": 2.1,
+      "bias": -2.1,
+      "rmse": 2.1,
+      "maeRh": 10.18,
+      "maeWind": null
+     }
+    },
+    "KJFK": {
+     "0": {
+      "n": 1,
+      "mae": 0.8,
+      "bias": 0.8,
+      "rmse": 0.8,
+      "maeRh": 4.39,
+      "maeWind": null
+     }
+    },
+    "OMDB": {
+     "0": {
+      "n": 1,
+      "mae": 2.5,
+      "bias": 2.5,
+      "rmse": 2.5,
+      "maeRh": 18.68,
+      "maeWind": null
+     }
+    },
+    "RJTT": {
+     "0": {
+      "n": 1,
+      "mae": 0.5,
+      "bias": 0.5,
+      "rmse": 0.5,
+      "maeRh": 14.23,
+      "maeWind": null
+     }
+    },
+    "SBGR": {
+     "0": {
+      "n": 1,
+      "mae": 1.9,
+      "bias": -1.9,
+      "rmse": 1.9,
+      "maeRh": 11.08,
+      "maeWind": null
+     }
+    },
+    "VIDP": {
+     "0": {
+      "n": 1,
+      "mae": 2.5,
+      "bias": 2.5,
+      "rmse": 2.5,
+      "maeRh": 47.9,
+      "maeWind": null
+     }
+    },
+    "WSSS": {
+     "0": {
+      "n": 1,
+      "mae": 2,
+      "bias": -2,
+      "rmse": 2,
+      "maeRh": 1.66,
+      "maeWind": null
+     }
+    },
+    "YSSY": {
+     "0": {
+      "n": 1,
+      "mae": 3,
+      "bias": 3,
+      "rmse": 3,
+      "maeRh": 18.14,
+      "maeWind": null
+     }
+    }
+   },
+   "daily": [
+    {
+     "day": "2026-12-12",
+     "mae": 1.81,
+     "n": 12
+    }
+   ],
    "reliability": {
-    "requests": 36,
+    "requests": 48,
     "okPct": 100,
     "p50": 127,
-    "p95": 795,
+    "p95": 749,
     "avgKb": 14.85,
     "recent": [
      {
@@ -733,6 +1279,78 @@
       "ms": 127,
       "ok": true,
       "b": 15134
+     },
+     {
+      "t": 1797115456,
+      "ms": 674,
+      "ok": true,
+      "b": 15189
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15231
+     },
+     {
+      "t": 1797115456,
+      "ms": 126,
+      "ok": true,
+      "b": 15278
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15184
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15147
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15253
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15235
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15109
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15153
+     },
+     {
+      "t": 1797115456,
+      "ms": 128,
+      "ok": true,
+      "b": 15312
+     },
+     {
+      "t": 1797115456,
+      "ms": 126,
+      "ok": true,
+      "b": 15258
+     },
+     {
+      "t": 1797115456,
+      "ms": 125,
+      "ok": true,
+      "b": 15134
      }
     ]
    }
@@ -756,13 +1374,13 @@
    "now": {
     "7timer": {
      "temp": 9,
-     "rh": 94.7,
+     "rh": 93.9,
      "wind": null
     },
     "met-no": {
-     "temp": 11.1,
+     "temp": 11,
      "rh": 91.6,
-     "wind": 5.4
+     "wind": 5.5
     },
     "wttr": {
      "temp": 11,
@@ -871,13 +1489,13 @@
    "now": {
     "7timer": {
      "temp": -1,
-     "rh": 80.4,
+     "rh": 80.7,
      "wind": null
     },
     "met-no": {
      "temp": -1.4,
      "rh": 95.4,
-     "wind": 2
+     "wind": 1.9
     },
     "wttr": {
      "temp": 0,
@@ -977,22 +1595,22 @@
    "lon": -21.9406,
    "tz": "Atlantic/Reykjavik",
    "at": 1797112800,
-   "obsAt": 1797112800,
+   "obsAt": 1797114720,
    "obs": {
-    "temp": 1,
-    "rh": 100,
-    "wind": 1
+    "temp": 2,
+    "rh": 93.1,
+    "wind": 2.6
    },
    "now": {
     "7timer": {
-     "temp": 1.6,
-     "rh": 96,
+     "temp": 1.3,
+     "rh": 96.2,
      "wind": null
     },
     "met-no": {
-     "temp": 0.7,
-     "rh": 95.4,
-     "wind": 4.4
+     "temp": 0.8,
+     "rh": 96.5,
+     "wind": 5.1
     },
     "wttr": {
      "temp": 1,
@@ -1101,13 +1719,13 @@
    "now": {
     "7timer": {
      "temp": 8,
-     "rh": 48.2,
+     "rh": 49.5,
      "wind": null
     },
     "met-no": {
-     "temp": 5.6,
-     "rh": 63.4,
-     "wind": 3.1
+     "temp": 5.5,
+     "rh": 63.9,
+     "wind": 3.2
     },
     "wttr": {
      "temp": 7,
@@ -1215,14 +1833,14 @@
    },
    "now": {
     "7timer": {
-     "temp": 0,
-     "rh": 24.8,
+     "temp": -0.2,
+     "rh": 25.6,
      "wind": null
     },
     "met-no": {
-     "temp": 0.4,
-     "rh": 24.1,
-     "wind": 6
+     "temp": 0.1,
+     "rh": 25.6,
+     "wind": 5.7
     },
     "wttr": {
      "temp": 2,
@@ -1330,14 +1948,14 @@
    },
    "now": {
     "7timer": {
-     "temp": 21,
-     "rh": 94.4,
+     "temp": 20.8,
+     "rh": 94.9,
      "wind": null
     },
     "met-no": {
-     "temp": 21,
-     "rh": 97.5,
-     "wind": 1.5
+     "temp": 20.9,
+     "rh": 98,
+     "wind": 1.6
     },
     "wttr": {
      "temp": 23,
@@ -1450,9 +2068,9 @@
      "wind": null
     },
     "met-no": {
-     "temp": 18.8,
-     "rh": 74.8,
-     "wind": 2.5
+     "temp": 18.4,
+     "rh": 77.3,
+     "wind": 3.1
     },
     "wttr": {
      "temp": 21,
@@ -1552,22 +2170,22 @@
    "lon": 55.3644,
    "tz": "Asia/Dubai",
    "at": 1797112800,
-   "obsAt": 1797112800,
+   "obsAt": 1797114600,
    "obs": {
-    "temp": 20,
-    "rh": 64.1,
-    "wind": 2.6
+    "temp": 19,
+    "rh": 68.2,
+    "wind": 1.5
    },
    "now": {
     "7timer": {
-     "temp": 21.5,
-     "rh": 49.5,
+     "temp": 21.4,
+     "rh": 49.6,
      "wind": null
     },
     "met-no": {
-     "temp": 17.4,
-     "rh": 76.3,
-     "wind": 2.3
+     "temp": 17.2,
+     "rh": 76.5,
+     "wind": 2.4
     },
     "wttr": {
      "temp": 16,
@@ -1667,22 +2285,22 @@
    "lon": 77.1031,
    "tz": "Asia/Kolkata",
    "at": 1797112800,
-   "obsAt": 1797112800,
+   "obsAt": 1797114600,
    "obs": {
     "temp": 12,
     "rh": 93.6,
-    "wind": 3.1
+    "wind": 2.6
    },
    "now": {
     "7timer": {
-     "temp": 14.5,
-     "rh": 45.8,
+     "temp": 14.4,
+     "rh": 46.6,
      "wind": null
     },
     "met-no": {
-     "temp": 12.6,
-     "rh": 95.2,
-     "wind": 2.6
+     "temp": 12.5,
+     "rh": 95.5,
+     "wind": 2.5
     },
     "wttr": {
      "temp": 14,
@@ -1782,22 +2400,22 @@
    "lon": 103.994,
    "tz": "Asia/Singapore",
    "at": 1797112800,
-   "obsAt": 1797112800,
+   "obsAt": 1797114600,
    "obs": {
-    "temp": 28,
-    "rh": 83.8,
-    "wind": 2.1
+    "temp": 27,
+    "rh": 88.8,
+    "wind": 1.5
    },
    "now": {
     "7timer": {
      "temp": 25,
-     "rh": 90.5,
+     "rh": 90.4,
      "wind": null
     },
     "met-no": {
-     "temp": 25.2,
-     "rh": 97.4,
-     "wind": 3.2
+     "temp": 25.1,
+     "rh": 97.6,
+     "wind": 3.5
     },
     "wttr": {
      "temp": 25,
@@ -1897,27 +2515,27 @@
    "lon": 139.7798,
    "tz": "Asia/Tokyo",
    "at": 1797112800,
-   "obsAt": 1797112800,
+   "obsAt": 1797114600,
    "obs": {
     "temp": 9,
-    "rh": 81.5,
-    "wind": 4.6
+    "rh": 76,
+    "wind": 4.1
    },
    "now": {
     "7timer": {
-     "temp": 9.5,
-     "rh": 61.9,
+     "temp": 9.4,
+     "rh": 62.3,
      "wind": null
     },
     "met-no": {
-     "temp": 6.4,
-     "rh": 83,
-     "wind": 5.2
+     "temp": 6.5,
+     "rh": 82.9,
+     "wind": 5.3
     },
     "wttr": {
      "temp": 8,
-     "rh": 72,
-     "wind": 1.7
+     "rh": 71,
+     "wind": 2.2
     }
    },
    "outlook": {
@@ -1978,25 +2596,25 @@
     "wttr": [
      7.3,
      8.7,
-     10.3,
-     10.7,
+     10,
      9.7,
      9,
      8.7,
      8,
      8,
      8,
+     8.3,
+     9,
+     8.7,
      8,
      8,
      7.7,
-     7,
-     7,
      6.7,
      6,
      6.3,
      7.3,
-     7.7,
-     6.7,
+     7.3,
+     6,
      null,
      null,
      null,
@@ -2012,22 +2630,22 @@
    "lon": 151.1772,
    "tz": "Australia/Sydney",
    "at": 1797112800,
-   "obsAt": 1797112800,
+   "obsAt": 1797114720,
    "obs": {
-    "temp": 27,
-    "rh": 74.1,
-    "wind": 4.1
+    "temp": 28,
+    "rh": 69.9,
+    "wind": 3.1
    },
    "now": {
     "7timer": {
-     "temp": 30.3,
-     "rh": 50.6,
+     "temp": 31.4,
+     "rh": 45.6,
      "wind": null
     },
     "met-no": {
-     "temp": 26.6,
-     "rh": 71,
-     "wind": 3.8
+     "temp": 27.2,
+     "rh": 68.3,
+     "wind": 3.9
     },
     "wttr": {
      "temp": 23,
